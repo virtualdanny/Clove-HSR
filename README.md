@@ -1,5 +1,5 @@
 <p align="center">
-  <img style="display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);transition: background-color 300ms;" src="https://media.discordapp.net/attachments/1572682686718546090/1574347743407640657/smfht7f.png?ex=6b055117&is=6b03ff97&hm=601cba6923acfa7ca4cd42ccb4f1159c543bd3a910e39605d682b9a113877351&format=webp&quality=lossless">
+  <img style="display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);transition: background-color 300ms;" src="https://imgur.com/4QoHfHH">
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 1. Download the latest release from the [Releases](../../releases) page.
 2. Extract the archive anywhere on your PC.
 3. Launch `Launcher.exe`.
-5. Press **`INSERT`** in-game to open the Clove menu.
+5. Press **`INSERT`** in-game to open the Asuna menu.
 
 ---
 
@@ -23,42 +23,44 @@
 
 **Battle**
 
-* Battle Speed
-* Unlock Auto-Battle
+* Godmode
+* Dumb Enemies
+* Multi Hit
+* Always Crit
+* Kill Aura
+* Auto Parry
+* Multi Damage
+* No Cooldown
+* Infinite Ultimate
 
 **Adventure**
 
-* Global Speed
+* Mob Vacuum
 * Noclip
-* Dumb Enemies
-* Cutscene Settings
-* Auto Talk
-* Talk Settings
-* Chest Teleport
-* Interplanar Jump: Infinite Jumps
-* Infinite Techniques
-* Auto Puzzle
+* Auto Loot
+* World Speed
+* Infinite Stamina
+* Unlock Camera
+* Waypoint Teleport
+* Unlock Psyche
 
 
 **Visuals**
 
-* Hide UI
 * Peeking
-* Fps Indicator
-* Free Camera
-* Fov Changer
-* Model Manipulation
-* Skin Changer
-* UID Changer
+* FOV
+* FPS Indicator
 
 **Misc**
 
 * Save\Load\Reset Config
 * Menu Settings
-* Fps Unlock
+* Auto Skip Cutscene
+* Auto Skip Dialogue
+* Peeking
 
 ---
 
 ## Support
 
-Clove support, updates, releases: **[discord.gg/HAz4eMKeb3](https://discord.gg/HAz4eMKeb3)**
+Asuna support, updates, releases: **[discord.gg/HAz4eMKeb3](https://discord.gg/HAz4eMKeb3)**
